@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Sayfa Bulunamadı · Sevim Akpınar</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Righteous&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .notfound {
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: clamp(1.2rem, 4vw, 2.6rem);
+      background: var(--bg-dark);
+      color: var(--light);
+    }
+    .notfound-code {
+      font-family: var(--font-display);
+      font-size: clamp(5rem, 18vw, 11rem);
+      line-height: 0.9;
+      color: var(--light);
+    }
+    .notfound-sub {
+      max-width: 42ch;
+      color: var(--dim);
+    }
+  </style>
+</head>
+<body>
+  <main class="notfound">
+    <span class="eyebrow" style="color: var(--dim)">404 — Sayfa Bulunamadı</span>
+    <h1 class="notfound-code">Kayıp Satır</h1>
+    <p class="notfound-sub">
+      Aradığın sayfa taşınmış ya da hiç var olmamış olabilir. Ana sayfaya dönüp
+      seçili projelere veya iletişim bölümüne buradan ulaşabilirsin.
+    </p>
+    <a href="/" class="cta-button">
+      Ana sayfaya dön
+      <span class="cta-glyph" aria-hidden="true">→</span>
+    </a>
+  </main>
+</body>
+</html>

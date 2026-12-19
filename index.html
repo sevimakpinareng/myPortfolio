@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sevim Akpınar — Backend &amp; AI Destekli Yazılım Geliştirici</title>
+  <meta name="description" content="Sevim Akpınar. Backend altyapısını yapay zeka özellikleriyle birleştiren full-stack yazılım geliştirici. İstanbul, Türkiye." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <!-- NOT: sevimakpinar.dev gerçek bir alan adı alınana kadar yer tutucudur. -->
+  <link rel="canonical" href="https://sevimakpinar.dev/" />
+
+  <!-- Favicon / app icons -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sevim Akpınar — Backend & AI Destekli Yazılım Geliştirici" />
+  <meta property="og:description" content="Backend altyapısını yapay zeka özellikleriyle birleştiren full-stack yazılım geliştirici. İstanbul, Türkiye." />
+  <meta property="og:url" content="https://sevimakpinar.dev/" />
+  <meta property="og:image" content="https://sevimakpinar.dev/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="tr_TR" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sevim Akpınar — Backend & AI Destekli Yazılım Geliştirici" />
+  <meta name="twitter:description" content="Backend altyapısını yapay zeka özellikleriyle birleştiren full-stack yazılım geliştirici." />
+  <meta name="twitter:image" content="https://sevimakpinar.dev/og-image.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Righteous&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- Person structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sevim Akpınar",
+    "jobTitle": "Backend & AI Destekli Yazılım Geliştirici",
+    "url": "https://sevimakpinar.dev/",
+    "email": "mailto:sevimakpinarengineer@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "İstanbul",
+      "addressCountry": "TR"
+    },
+    "sameAs": [
+      "https://github.com/sevimakpinareng",
+      "https://www.linkedin.com/in/sevimakpinar/"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "İstanbul Topkapı Üniversitesi"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <!-- Fixed topographic contour background -->
+  <svg class="contour-bg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path d="M -50 60 Q 150 10, 300 70 T 600 50 T 900 90 T 1200 40 T 1650 80" />
+    <path d="M -50 120 Q 180 180, 340 110 T 650 140 T 950 100 T 1250 150 T 1650 110" />
+    <path d="M -50 190 Q 120 140, 290 200 T 580 170 T 890 210 T 1210 160 T 1650 200" />
+    <path d="M -50 260 Q 200 320, 360 250 T 660 290 T 970 240 T 1270 300 T 1650 250" />
+    <path d="M -50 330 Q 140 280, 310 340 T 610 310 T 920 350 T 1230 300 T 1650 340" />
+    <path d="M -50 400 Q 220 460, 380 390 T 680 430 T 990 380 T 1290 440 T 1650 390" />
+    <path d="M -50 470 Q 160 420, 330 480 T 630 450 T 940 490 T 1240 440 T 1650 480" />
+    <path d="M -50 540 Q 240 600, 400 530 T 700 570 T 1010 520 T 1310 580 T 1650 530" />
+    <path d="M -50 610 Q 180 560, 350 620 T 650 590 T 960 630 T 1260 580 T 1650 620" />
+    <path d="M -50 680 Q 260 740, 420 670 T 720 710 T 1030 660 T 1330 720 T 1650 670" />
+    <path d="M -50 750 Q 200 700, 370 760 T 670 730 T 980 770 T 1280 720 T 1650 760" />
+    <path d="M -50 820 Q 280 880, 440 810 T 740 850 T 1050 800 T 1350 860 T 1650 810" />
+    <path d="M -50 890 Q 220 840, 390 900 T 690 870 T 1000 910 T 1300 860 T 1650 900" />
+    <path d="M -50 940 Q 150 900, 320 950 T 620 920 T 930 960 T 1230 910 T 1650 950" />
+    <path d="M -50 980 Q 300 940, 460 990 T 760 960 T 1070 1000 T 1370 950 T 1650 990" />
+  </svg>
+
+  <!-- Nav -->
+  <nav class="nav">
+    <a href="#" class="nav-brand">AKPINAR</a>
+    <div class="nav-right">
+      <a href="/cv/Sevim-Akpinar-CV.pdf" class="nav-cv-link" download>CV İndir</a>
+      <button class="nav-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteMenu" aria-label="Open index">
+        <span class="nav-toggle-label">Index</span>
+        <span class="nav-toggle-glyph" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Full-viewport slide-down menu -->
+  <div class="site-menu" id="siteMenu">
+    <ol class="site-menu-list">
+      <li><a href="#about" data-menu-link>01 Hakkımda</a></li>
+      <li><a href="#experience" data-menu-link>02 Deneyim</a></li>
+      <li><a href="#works" data-menu-link>03 Seçili Projeler</a></li>
+      <li><a href="#capabilities" data-menu-link>04 Yetkinlikler</a></li>
+      <li><a href="#process" data-menu-link>05 Süreç</a></li>
+      <li><a href="#archive" data-menu-link>06 Arşiv</a></li>
+      <li><a href="#commission" data-menu-link>07 İletişim</a></li>
+    </ol>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero">
+    <canvas aria-hidden="true"></canvas>
+    <div class="hero-overlay">
+      <div class="hero-top-row">
+        <div class="hero-eyebrow">N — 01 · Index 2025 / 2026 · Edition 001 · İstanbul, Türkiye</div>
+        <div class="hero-top-right">
+          <div class="hero-status"><span class="status-dot"></span>Çevrimiçi · Staj ve iş fırsatlarına açık</div>
+          <a href="/cv/Sevim-Akpinar-CV.pdf" class="hero-cv-link" download>Özgeçmişi İndir (PDF)</a>
+        </div>
+      </div>
+      <div class="hero-bottom-row">
+        <h1 class="hero-title">
+          Sistem Mantığı
+          <em>— Yapay Zeka Desteği</em>
+        </h1>
+        <div class="hero-hints">
+          <span>Trace the surface</span>
+          <span>Reveal underneath</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item">AKPINAR</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item">Backend &amp; AI Destekli Yazılım Geliştirici</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item">Portfolyo 2025 / 2026</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item">Sistem Mantığı — Yapay Zeka Desteği</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item">Staj / İş Fırsatlarına Açık</span>
+      <span class="marquee-dot"></span>
+      <!-- duplicate for seamless loop -->
+      <span class="marquee-item">AKPINAR</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item">Backend &amp; AI Destekli Yazılım Geliştirici</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item">Portfolyo 2025 / 2026</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item">Sistem Mantığı — Yapay Zeka Desteği</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item">Staj / İş Fırsatlarına Açık</span>
+      <span class="marquee-dot"></span>
+    </div>
+  </div>
+
+  <main class="main" id="main">
+    <!-- 01 About -->
+    <section class="section about" id="about" data-reveal>
+      <div class="section-head">
+        <span class="section-label">01 — Hakkımda</span>
+        <span class="page-folio">p. 014</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="display-md about-headline">
+            Backend sistemler kurarım.
+            <em class="synthetic-italic">— yapay zekayla konuşturarak —</em>
+            Üretime hazır, uçtan uca.
+          </h2>
+        </div>
+        <div class="about-right">
+          <p class="drop-cap">
+            İstanbul Topkapı Üniversitesi'nde Bilgisayar Mühendisliği son sınıf öğrencisiyim
+            (beklenen mezuniyet 2027). TypeScript/Node.js, Python, C#/.NET ve Java/Spring Boot
+            ile production'a alınmış REST API'ler ve full-stack uygulamalar geliştiriyorum.
+            Event-driven mimariler, PostgreSQL veri modelleme, Docker/CI-CD, JWT/OAuth2 kimlik
+            doğrulama ve otomatik test (JUnit, Testcontainers, Vitest) konularında uçtan uca
+            proje deneyimine sahibim.
+          </p>
+          <p>
+            LLM entegrasyonu, RAG (Retrieval-Augmented Generation), vektör arama ve AI destekli
+            geliştirme araçları üzerine production'a hazır projeler geliştirdim; backend
+            altyapısını yapay zeka özellikleriyle birleştiren sistemler kurmaya odaklanıyorum.
+          </p>
+          <dl class="about-meta">
+            <div class="about-meta-row">
+              <dt>Sınıf</dt>
+              <dd>Backend &amp; AI Destekli Yazılım Geliştirici</dd>
+            </div>
+            <div class="about-meta-row">
+              <dt>Köken</dt>
+              <dd>İstanbul Topkapı Üniversitesi, Bilgisayar Mühendisliği</dd>
+            </div>
+            <div class="about-meta-row">
+              <dt>Odak</dt>
+              <dd>Backend sistemler · RAG/LLM entegrasyonu · Event-driven mimari</dd>
+            </div>
+            <div class="about-meta-row">
+              <dt>Durum</dt>
+              <dd>Staj / iş fırsatlarına açık, İstanbul</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Experience -->
+    <section class="section experience" id="experience" data-reveal>
+      <div class="section-head">
+        <span class="section-label">02 — Deneyim</span>
+        <span class="page-folio">p. 021</span>
+      </div>
+      <ol class="experience-list">
+        <li class="experience-item">
+          <div class="experience-date">Ara 2025 – May 2026</div>
+          <div class="experience-body">
+            <h3 class="display-sm experience-role">Backend &amp; Full-Stack Developer <span class="experience-tag">(Gönüllü)</span></h3>
+            <div class="experience-org">Balyemez Ar-Ge · İstanbul, Türkiye</div>
+            <p class="experience-desc">
+              Next.js, React ve TypeScript kullanarak şirketin kurumsal web sitesini sıfırdan
+              geliştirip yayına aldım; Arapça, İngilizce ve Türkçe olmak üzere 3 dilli destek
+              ve duyarlı (responsive) tasarım sundum.
+            </p>
+          </div>
+        </li>
+        <li class="experience-item">
+          <div class="experience-date">Eyl 2025 – Şub 2026</div>
+          <div class="experience-body">
+            <h3 class="display-sm experience-role">Freelance Yazılım Stajyeri</h3>
+            <div class="experience-org">Massimo Creative (Reklam Ajansı) · Uzaktan</div>
+            <p class="experience-desc">
+              Reklam ajansı müşterileri için canlı web siteleri ve arayüzler geliştirerek,
+              ticari bir ajans ortamında web projelerinin uçtan uca teslimatını
+              gerçekleştirdim.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 03 Selected Works -->
+    <section class="section works" id="works" data-reveal>
+      <div class="section-head">
+        <span class="section-label">03 — Seçili Projeler</span>
+        <span class="page-folio">p. 027</span>
+      </div>
+
+      <ol class="works-list">
+        <li class="work" data-reveal>
+          <div class="work-visual" data-pattern="ellipses">
+            <picture>
+              <source type="image/avif" srcset="/projects/fintrack/dashboard-640.avif 640w, /projects/fintrack/dashboard-1280.avif 1280w, /projects/fintrack/dashboard-1920.avif 1920w" sizes="(max-width: 960px) 100vw, 50vw" />
+              <source type="image/webp" srcset="/projects/fintrack/dashboard-640.webp 640w, /projects/fintrack/dashboard-1280.webp 1280w, /projects/fintrack/dashboard-1920.webp 1920w" sizes="(max-width: 960px) 100vw, 50vw" />
+              <img class="work-photo" src="/projects/fintrack/dashboard-1280.webp" width="2840" height="1588" loading="lazy" decoding="async" alt="FinTrack bütçe panosu ekran görüntüsü" />
+            </picture>
+            <svg class="work-contour" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+              <ellipse cx="200" cy="150" rx="60" ry="40" />
+              <ellipse cx="200" cy="150" rx="110" ry="75" />
+              <ellipse cx="200" cy="150" rx="160" ry="110" />
+              <ellipse cx="200" cy="150" rx="210" ry="145" />
+            </svg>
+            <span class="work-index">FT</span>
+          </div>
+          <div class="work-info">
+            <div class="work-meta">(01 / 04) · Şub 2026 – Mar 2026</div>
+            <h3 class="display-sm work-title">FinTrack</h3>
+            <dl class="work-breakdown">
+              <div class="work-breakdown-row">
+                <dt>Problem</dt>
+                <dd>Kişisel harcamaları takip etmek ve bütçe aşımını zamanında fark etmek zor.</dd>
+              </div>
+              <div class="work-breakdown-row">
+                <dt>Çözüm</dt>
+                <dd>Bütçe aşımı uyarıları ve kategori bazlı analiz panelleri sunan full-stack kişisel finans uygulaması.</dd>
+              </div>
+              <div class="work-breakdown-row">
+                <dt>Mimari</dt>
+                <dd>Node.js/Express + Prisma + PostgreSQL backend, React + Vite frontend; JWT + bcrypt kimlik doğrulama, Zod ile veri doğrulama, parasal işlemlerde Decimal hassasiyeti.</dd>
+              </div>
+              <div class="work-breakdown-row">
+                <dt>Sonuç</dt>
+                <dd>Vitest ile backend/frontend otomatik test kapsamı; Docker + CI/CD ile canlıya alındı.</dd>
+              </div>
+            </dl>
+            <div class="work-tags">
+              <span class="pill">TypeScript</span>
+              <span class="pill">PostgreSQL</span>
+              <span class="pill">Docker</span>
+              <span class="pill">CI/CD</span>
+            </div>
+            <a href="https://pleasant-friendship-production-9b39.up.railway.app" class="link-underline" target="_blank" rel="noopener">Canlı demoyu gör →</a>
+          </div>
+        </li>
+
+        <li class="work" data-reveal>
+          <div class="work-visual" data-pattern="curves">
+            <video class="work-photo work-video" muted loop playsinline preload="none" poster="/projects/demarches/poster.webp" aria-label="Démarches arayüzünün kısa ekran kaydı">
+              <source src="/projects/demarches/demo.webm" type="video/webm" />
+              <source src="/projects/demarches/demo.mp4" type="video/mp4" />
+            </video>
+            <svg class="work-contour" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M -20 80 Q 100 40, 200 90 T 420 70" />
+              <path d="M -20 130 Q 120 170, 220 120 T 420 140" />
+              <path d="M -20 180 Q 90 140, 210 190 T 420 160" />
+              <path d="M -20 230 Q 140 260, 240 210 T 420 240" />
+            </svg>
+            <span class="work-index">DM</span>
+          </div>
+          <div class="work-info">
+            <div class="work-meta">(02 / 04) · Oca 2026 – May 2026</div>
+            <h3 class="display-sm work-title">Démarches</h3>
+            <dl class="work-breakdown">
+              <div class="work-breakdown-row">
+                <dt>Problem</dt>
+                <dd>İdari işlemler için LLM'lerin kaynağı belirsiz veya hatalı (halüsinasyon) yanıt verme riski.</dd>
+              </div>
+              <div class="work-breakdown-row">
+                <dt>Çözüm</dt>
+                <dd>Yalnızca resmî kaynaklara dayalı, satır içi atıflı yanıt üreten; kapsam dışı sorularda yanıt vermeyen kaynağa sadık bir RAG asistanı.</dd>
+              </div>
+              <div class="work-breakdown-row">
+                <dt>Mimari</dt>
+                <dd>Qdrant vektör veritabanı + Mistral AI (LLM API), Python/FastAPI backend, Next.js frontend; streaming yanıt ve CI hattı.</dd>
+              </div>
+              <div class="work-breakdown-row">
+                <dt>Sonuç</dt>
+                <dd>Otomatik değerlendirmede %100 hit-rate@5 (17 soru) ve kapsam dışı sorularda %100 reddetme oranı (3 soru).</dd>
+              </div>
+            </dl>
+            <div class="work-tags">
+              <span class="pill">Python</span>
+              <span class="pill">FastAPI</span>
+              <span class="pill">Qdrant</span>
+              <span class="pill">Next.js</span>
+            </div>
+            <a href="https://github.com/sevimakpinareng/demarches" class="link-underline" target="_blank" rel="noopener">Repoyu gör →</a>
+          </div>
+        </li>
+
+        <li class="work" data-reveal>
+          <div class="work-visual" data-pattern="grid">
+            <svg class="work-contour" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+              <line x1="0" y1="50" x2="400" y2="50" />
+              <line x1="0" y1="110" x2="400" y2="110" />
+              <line x1="0" y1="170" x2="400" y2="170" />
+              <line x1="0" y1="230" x2="400" y2="230" />
+              <line x1="80" y1="0" x2="80" y2="300" />
+              <line x1="160" y1="0" x2="160" y2="300" />
+              <line x1="240" y1="0" x2="240" y2="300" />
+              <line x1="320" y1="0" x2="320" y2="300" />
+              <circle cx="200" cy="150" r="70" />
+              <circle cx="200" cy="150" r="40" />
+            </svg>
+            <span class="work-index">PR</span>
+            <span class="work-visual-title">AI PR Reviewer</span>
+          </div>
+          <div class="work-info">
+            <div class="work-meta">(03 / 04) · Haz 2026 – Tem 2026</div>
+            <h3 class="display-sm work-title">AI PR Reviewer</h3>
+            <dl class="work-breakdown">
+              <div class="work-breakdown-row">
+                <dt>Problem</dt>
+                <dd>Manuel pull request incelemesi zaman alıyor ve tutarsız olabiliyor.</dd>
+              </div>
+              <div class="work-breakdown-row">
+                <dt>Çözüm</dt>
+                <dd>GitHub pull request'lerini otomatik analiz eden event-driven bir Spring Boot servisi.</dd>
+              </div>
+              <div class="work-breakdown-row">
+                <dt>Mimari</dt>
+                <dd>HMAC doğrulamalı webhook + GitHub App (RSA/JWT) kimlik doğrulaması; Spring AI (Ollama/Mistral) ile diff tabanlı yapılandırılmış inceleme çıktıları, Flyway migrasyonlarıyla PostgreSQL.</dd>
+              </div>
+              <div class="work-breakdown-row">
+                <dt>Sonuç</dt>
+                <dd>Testcontainers ile birim/entegrasyon testleri; manuel PR inceleme yükünü azaltan otomatik akış.</dd>
+              </div>
+            </dl>
+            <div class="work-tags">
+              <span class="pill">Java 21</span>
+              <span class="pill">Spring Boot</span>
+              <span class="pill">Spring AI</span>
+              <span class="pill">PostgreSQL</span>
+            </div>
+            <a href="https://github.com/sevimakpinareng/ai-pr-reviewer" class="link-underline" target="_blank" rel="noopener">Repoyu gör →</a>
+          </div>
+        </li>
+
+        <li class="work" data-reveal>
+          <div class="work-visual" data-pattern="screenshot">
+            <picture>
+              <source type="image/avif" srcset="/projects/reservation-api/reservation-640.avif 640w, /projects/reservation-api/reservation-1280.avif 1280w, /projects/reservation-api/reservation-1920.avif 1920w" sizes="(max-width: 960px) 100vw, 50vw" />
+              <source type="image/webp" srcset="/projects/reservation-api/reservation-640.webp 640w, /projects/reservation-api/reservation-1280.webp 1280w, /projects/reservation-api/reservation-1920.webp 1920w" sizes="(max-width: 960px) 100vw, 50vw" />
+              <img class="work-photo" src="/projects/reservation-api/reservation-1280.webp" width="3420" height="2148" loading="lazy" decoding="async" alt="Reservation System API'nin Scalar API referans arayüzü ekran görüntüsü" />
+            </picture>
+            <svg class="work-contour" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+              <rect x="40" y="40" width="320" height="220" rx="4" />
+              <line x1="40" y1="90" x2="360" y2="90" />
+              <line x1="90" y1="40" x2="90" y2="260" />
+            </svg>
+            <span class="work-index">RA</span>
+          </div>
+          <div class="work-info">
+            <div class="work-meta">(04 / 04) · Nis 2026</div>
+            <h3 class="display-sm work-title">Reservation System API</h3>
+            <dl class="work-breakdown">
+              <div class="work-breakdown-row">
+                <dt>Problem</dt>
+                <dd>Eşzamanlı rezervasyon isteklerinde çift rezervasyon (double-booking) riski.</dd>
+              </div>
+              <div class="work-breakdown-row">
+                <dt>Çözüm</dt>
+                <dd>Production ortamında canlı çalışan, Clean Architecture tabanlı bir rezervasyon REST API'si.</dd>
+              </div>
+              <div class="work-breakdown-row">
+                <dt>Mimari</dt>
+                <dd>.NET 10/C#/ASP.NET Core + EF Core + PostgreSQL; refresh token rotasyonlu JWT, BCrypt, rol tabanlı yetkilendirme; PostgreSQL exclusion constraint ile çift rezervasyon engeli.</dd>
+              </div>
+              <div class="work-breakdown-row">
+                <dt>Sonuç</dt>
+                <dd>Eşzamanlı yük altında doğrulandı (iki paralel aynı rezervasyon → bir 201, bir 409); 69 otomatik test (Testcontainers dahil), GitHub Actions CI/CD.</dd>
+              </div>
+            </dl>
+            <div class="work-tags">
+              <span class="pill">.NET 10</span>
+              <span class="pill">C#</span>
+              <span class="pill">PostgreSQL</span>
+              <span class="pill">Docker</span>
+            </div>
+            <a href="https://github.com/sevimakpinareng/reservation-api" class="link-underline" target="_blank" rel="noopener">Repoyu gör →</a>
+            <a href="https://reservation-api-tslv.onrender.com/scalar/v1" class="link-underline" target="_blank" rel="noopener">Canlı API'yi gör →</a>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 04 Capabilities -->
+    <section class="section capabilities" id="capabilities" data-reveal>
+      <div class="section-head">
+        <span class="section-label">04 — Yetkinlikler</span>
+        <span class="page-folio">p. 041</span>
+      </div>
+      <div class="capabilities-grid">
+        <div class="capability">
+          <span class="capability-index">↳ 01</span>
+          <h3 class="display-sm">Backend &amp; API Geliştirme</h3>
+          <p>Node.js/Express, ASP.NET Core, Spring Boot ile REST API tasarımı; JWT, OAuth2, OpenAPI/Swagger.</p>
+          <div class="capability-tags">
+            <span>Node.js</span><span>TypeScript</span><span>.NET</span><span>Spring Boot</span>
+          </div>
+        </div>
+        <div class="capability">
+          <span class="capability-index">↳ 02</span>
+          <h3 class="display-sm">Yapay Zeka &amp; LLM Entegrasyonu</h3>
+          <p>RAG mimarileri, vektör arama, LLM API entegrasyonu (Mistral AI, Ollama), Spring AI ve yapılandırılmış çıktı tasarımı.</p>
+          <div class="capability-tags">
+            <span>RAG</span><span>Vektör Arama</span><span>Spring AI</span><span>AI Agent</span>
+          </div>
+        </div>
+        <div class="capability">
+          <span class="capability-index">↳ 03</span>
+          <h3 class="display-sm">Veritabanı &amp; Veri Yönetimi</h3>
+          <p>PostgreSQL veri modelleme, SQL, Qdrant vektör veritabanı, Flyway migrasyonları.</p>
+          <div class="capability-tags">
+            <span>PostgreSQL</span><span>SQL</span><span>Qdrant</span><span>Flyway</span>
+          </div>
+        </div>
+        <div class="capability">
+          <span class="capability-index">↳ 04</span>
+          <h3 class="display-sm">DevOps, Test &amp; CI/CD</h3>
+          <p>Docker, Docker Compose, GitHub Actions; JUnit, Testcontainers, Vitest, Supertest ile otomatik test.</p>
+          <div class="capability-tags">
+            <span>Docker</span><span>GitHub Actions</span><span>Testcontainers</span><span>Vitest</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Process -->
+    <section class="section process" id="process" data-reveal>
+      <div class="section-head">
+        <span class="section-label">05 — Süreç</span>
+        <span class="page-folio">p. 058</span>
+      </div>
+      <div class="process-steps">
+        <div class="process-step">
+          <span class="process-number">01</span>
+          <h3 class="eyebrow">Analiz</h3>
+          <p>Gereksinimleri ve veri modelini çıkarır, mimariyi event-driven ve asenkron akışlara göre tasarlarım.</p>
+        </div>
+        <div class="process-step">
+          <span class="process-number">02</span>
+          <h3 class="eyebrow">Mimari</h3>
+          <p>Clean Architecture ve SOLID prensipleriyle katmanları kurar, kimlik doğrulama ve güvenlik stratejisini belirlerim.</p>
+        </div>
+        <div class="process-step">
+          <span class="process-number">03</span>
+          <h3 class="eyebrow">Geliştirme</h3>
+          <p>Backend servisini ve gerekiyorsa AI/LLM entegrasyonunu üretim standartlarında, test kapsamıyla birlikte yazarım.</p>
+        </div>
+        <div class="process-step">
+          <span class="process-number">04</span>
+          <h3 class="eyebrow">Test &amp; Dağıtım</h3>
+          <p>Testcontainers/JUnit/Vitest ile otomatik test, Docker ve CI/CD hattıyla üretime alırım.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 Archive -->
+    <section class="section archive" id="archive" data-reveal>
+      <div class="section-head">
+        <span class="section-label">06 — Arşiv</span>
+        <span class="page-folio">p. 066</span>
+      </div>
+      <div class="archive-grid">
+        <figure class="study" data-reveal>
+          <div class="study-visual" data-pattern="rings"></div>
+          <figcaption><span>Turkcell Geleceği Yazanlar Programı</span><span class="tag">11 Sertifika · Java · C# · Python</span></figcaption>
+        </figure>
+        <figure class="study" data-reveal>
+          <div class="study-visual" data-pattern="grid"></div>
+          <figcaption><span>Siber Güvenlik ve Yapay Zeka Yaz Kampı</span><span class="tag">Boğaziçi Üniversitesi · Veri Bilimi</span></figcaption>
+        </figure>
+        <figure class="study" data-reveal>
+          <div class="study-visual" data-pattern="waves"></div>
+          <figcaption><span>C# Deep Dive Coding 101</span><span class="tag">İstanbul Eğitim Akademi</span></figcaption>
+        </figure>
+        <figure class="study" data-reveal>
+          <div class="study-visual" data-pattern="diag"></div>
+          <figcaption><span>Bulut &amp; Altyapı (Öğrenme Sürecinde)</span><span class="tag">AWS Lambda · API Gateway · DynamoDB · SQS</span></figcaption>
+        </figure>
+        <figure class="study" data-reveal>
+          <div class="study-visual" data-pattern="dots"></div>
+          <figcaption><span>Diller</span><span class="tag">Türkçe (Ana dil) · İngilizce B2 · Arapça A2 · Fransızca A1</span></figcaption>
+        </figure>
+      </div>
+      <a href="https://github.com/sevimakpinareng" target="_blank" rel="noopener" class="pill pill-link">Tüm projeleri gör ↗</a>
+    </section>
+
+    <!-- 07 Commission / CTA -->
+    <section class="section cta" id="commission" data-reveal>
+      <h2 class="display-cta">
+        Birlikte
+        <em class="synthetic-italic">— üretim-hazır —</em>
+        sistemler kuralım.
+      </h2>
+      <p class="cta-sub">
+        Yeni teknolojileri hızla öğrenen, sorumluluk almaktan çekinmeyen bir Backend &amp; AI
+        destekli yazılım geliştiricisiyim. Staj ve iş fırsatlarına açığım.
+      </p>
+      <a href="mailto:sevimakpinarengineer@gmail.com" class="cta-button">
+        Bana Ulaşın
+        <span class="cta-glyph" aria-hidden="true">→</span>
+      </a>
+      <div class="cta-meta">
+        <span>sevimakpinarengineer@gmail.com</span>
+        <span>İstanbul, Türkiye</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <span class="footer-brand">AKPINAR</span>
+      <span class="footer-tagline synthetic-italic">Sistem Mantığı / Yapay Zeka Desteği</span>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <span class="footer-label">Index</span>
+        <a href="#about">01 Hakkımda</a>
+        <a href="#experience">02 Deneyim</a>
+        <a href="#works">03 Seçili Projeler</a>
+        <a href="#capabilities">04 Yetkinlikler</a>
+        <a href="#process">05 Süreç</a>
+        <a href="#archive">06 Arşiv</a>
+        <a href="#commission">07 İletişim</a>
+      </div>
+      <div class="footer-col">
+        <span class="footer-label">Kanallar</span>
+        <a href="https://github.com/sevimakpinareng" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/sevimakpinar/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:sevimakpinarengineer@gmail.com">E-posta</a>
+        <a href="/cv/Sevim-Akpinar-CV.pdf" download>Özgeçmiş (PDF)</a>
+      </div>
+      <div class="footer-col">
+        <span class="footer-label">İletişim</span>
+        <a href="mailto:sevimakpinarengineer@gmail.com">sevimakpinarengineer@gmail.com</a>
+        <span>+90 531 586 02 83</span>
+        <span>İstanbul, Türkiye</span>
+      </div>
+      <div class="footer-col">
+        <span class="footer-label">Index No.</span>
+        <span>Edition 001 · 2025–<span id="footYear">2026</span></span>
+      </div>
+    </div>
+    <div class="footer-lockup" aria-hidden="true">SEVİM AKPINAR</div>
+  </footer>
+
+  <script type="module" src="/script.js"></script>
+
+  <!-- Menu + scroll-reveal — the only inline script, per spec. -->
+  <script>
+    (function () {
+      var footYear = document.getElementById('footYear');
+      if (footYear) footYear.textContent = new Date().getFullYear();
+
+      var toggle = document.getElementById('menuToggle');
+      var menu = document.getElementById('siteMenu');
+      var html = document.documentElement;
+      var closeTimer = null;
+
+      function openMenu() {
+        clearTimeout(closeTimer);
+        menu.classList.add('is-open');
+        html.classList.add('menu-open');
+        toggle.setAttribute('aria-expanded', 'true');
+        toggle.classList.add('is-open');
+      }
+
+      function closeMenu() {
+        menu.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.classList.remove('is-open');
+        closeTimer = setTimeout(function () {
+          html.classList.remove('menu-open');
+        }, 480);
+      }
+
+      toggle.addEventListener('click', function () {
+        if (menu.classList.contains('is-open')) {
+          closeMenu();
+        } else {
+          openMenu();
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && menu.classList.contains('is-open')) closeMenu();
+      });
+
+      var links = menu.querySelectorAll('[data-menu-link]');
+      for (var i = 0; i < links.length; i++) {
+        links[i].addEventListener('click', closeMenu);
+      }
+
+      // Scroll reveal via IntersectionObserver.
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var targets = document.querySelectorAll('[data-reveal]');
+
+      if (reduceMotion || !('IntersectionObserver' in window)) {
+        targets.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      } else {
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -8% 0px' }
+        );
+        targets.forEach(function (el) {
+          observer.observe(el);
+        });
+      }
+
+      // Démarches case-study clip: play only while in view, poster-only
+      // under prefers-reduced-motion.
+      var caseVideo = document.querySelector('.work-video');
+      if (caseVideo) {
+        if (reduceMotion) {
+          caseVideo.removeAttribute('autoplay');
+          caseVideo.pause();
+        } else if ('IntersectionObserver' in window) {
+          var videoObserver = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  caseVideo.play().catch(function () {});
+                } else {
+                  caseVideo.pause();
+                }
+              });
+            },
+            { threshold: 0.25 }
+          );
+          videoObserver.observe(caseVideo);
+        } else {
+          caseVideo.play().catch(function () {});
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

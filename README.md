@@ -71,8 +71,15 @@ güncellenmeli, site metinleri ona göre senkronize edilmelidir.
 - Favicon seti, Open Graph/Twitter Card meta etiketleri ve `Person` JSON-LD
   yapılandırılmış verisi `index.html` `<head>` içinde tanımlı.
 
+## Canlı adres
+
+Site şu anda Render üzerinde yayında: **https://sevim-akpinar-portfolio.onrender.com**
+(statik site, GitHub `main` dalına her push'ta otomatik yeniden deploy olur.)
+
 ## Yapılacaklar / bilinen eksikler
 
-- `index.html` ve `robots.txt`/`sitemap.xml` içindeki `https://sevimakpinar.dev`
-  **placeholder bir alan adıdır** — gerçek domain alındığında tüm canonical/OG/
-  sitemap referansları güncellenmelidir.
+- `index.html`, `robots.txt` ve `sitemap.xml` içindeki canonical/OG/sitemap
+  referansları şu an **geçici Render alt alan adını** (`sevim-akpinar-portfolio.onrender.com`)
+  kullanıyor. Özel bir domain (ör. `sevimakpinar.dev` veya `sevimakpinar.com`)
+  alındığında: (1) Render servisine "Custom Domain" olarak eklenmeli, (2) bu
+  üç dosyadaki tüm `onrender.com` referansları yeni domainle değiştirilmelidir.

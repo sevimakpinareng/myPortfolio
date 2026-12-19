@@ -73,13 +73,13 @@ güncellenmeli, site metinleri ona göre senkronize edilmelidir.
 
 ## Canlı adres
 
-Site şu anda Render üzerinde yayında: **https://sevim-akpinar-portfolio.onrender.com**
+Site şu anda Render üzerinde yayında: **https://sevimakpinar.onrender.com**
 (statik site, GitHub `main` dalına her push'ta otomatik yeniden deploy olur.)
 
 ## Yapılacaklar / bilinen eksikler
 
 - `index.html`, `robots.txt` ve `sitemap.xml` içindeki canonical/OG/sitemap
-  referansları şu an **geçici Render alt alan adını** (`sevim-akpinar-portfolio.onrender.com`)
+  referansları şu an **geçici Render alt alan adını** (`sevimakpinar.onrender.com`)
   kullanıyor. Özel bir domain (ör. `sevimakpinar.dev` veya `sevimakpinar.com`)
   alındığında: (1) Render servisine "Custom Domain" olarak eklenmeli, (2) bu
   üç dosyadaki tüm `onrender.com` referansları yeni domainle değiştirilmelidir.

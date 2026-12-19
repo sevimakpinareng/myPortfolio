@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sevim-akpinar-portfolio.onrender.com/sitemap.xml
+Sitemap: https://sevimakpinar.onrender.com/sitemap.xml

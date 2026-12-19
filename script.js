@@ -239,19 +239,19 @@ function initHero() {
     setMouseFromClient(e.clientX, e.clientY);
   });
 
+  // Passive: we only read the touch position to drive the fluid-trail
+  // effect, we never block the page's native scroll (a previous
+  // preventDefault() here was swallowing every swipe that started over
+  // the hero canvas, which covers most of the first mobile screen).
   window.addEventListener(
     'touchmove',
     (e) => {
       if (e.touches && e.touches[0]) {
         const t = e.touches[0];
-        const rect = canvas.getBoundingClientRect();
-        const inside =
-          t.clientX >= rect.left && t.clientX <= rect.right && t.clientY >= rect.top && t.clientY <= rect.bottom;
-        if (inside) e.preventDefault();
         setMouseFromClient(t.clientX, t.clientY);
       }
     },
-    { passive: false }
+    { passive: true }
   );
 
   // --- Resize ------------------------------------------------------------
